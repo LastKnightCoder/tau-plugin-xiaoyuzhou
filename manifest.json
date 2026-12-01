@@ -1,0 +1,26 @@
+{
+  "id": "xiaoyuzhou",
+  "name": "小宇宙",
+  "description": "粘贴小宇宙单集链接即可把播客加入笔记和白板，在线收听并记住播放进度。",
+  "categories": ["audio"],
+  "keywords": ["小宇宙", "播客", "音频"],
+  "locales": ["zh-CN", "zh-TW", "en-US"],
+  "i18n": {
+    "zh-TW": {
+      "name": "小宇宙",
+      "description": "貼上小宇宙單集連結即可把 Podcast 加入記事和白板，線上收聽並記住播放進度。",
+      "keywords": ["小宇宙", "Podcast", "音訊"]
+    },
+    "en-US": {
+      "name": "Xiaoyuzhou",
+      "description": "Paste a Xiaoyuzhou episode link to add the podcast to notes and whiteboards, stream it, and pick up where you left off.",
+      "keywords": ["Xiaoyuzhou", "podcast", "audio"]
+    }
+  },
+  "version": "0.1.0",
+  "targets": {
+    "desktop": {
+      "minAppVersion": "0.71.0"
+    }
+  }
+}
