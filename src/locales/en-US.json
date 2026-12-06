@@ -1,0 +1,14 @@
+{
+  "provider.name": "Xiaoyuzhou",
+  "picker.urlLabel": "Episode link",
+  "picker.urlHint": "Paste a Xiaoyuzhou episode page link",
+  "picker.urlPlaceholder": "https://www.xiaoyuzhoufm.com/episode/...",
+  "picker.empty": "Enter a Xiaoyuzhou episode link",
+  "picker.invalid": "Enter a valid Xiaoyuzhou episode link",
+  "picker.analyze": "Resolve link",
+  "picker.analyzing": "Resolving…",
+  "picker.back": "Back",
+  "picker.cancel": "Cancel",
+  "picker.confirm": "Add",
+  "picker.submitting": "Adding…"
+}

@@ -74,7 +74,7 @@ it("引用只保存单集 ID，每次播放重新读取页面拿当前音频地�
       new Response(page({ title: "第二期", enclosure: { url: "https://media.xyzcdn.net/d.m4a" } }))
   );
   const instance = createXiaoyuzhouInstance(fetch as unknown as typeof globalThis.fetch);
-  const resolved = await instance.resolve(`${pageUrl}?s=abc`, signal());
+  const resolved = await instance.resolveUrl!(`${pageUrl}?s=abc`, signal());
   expect(resolved.ref).toEqual({ eid });
   expect(await instance.getPlayback(resolved.ref, signal())).toEqual({
     url: "https://media.xyzcdn.net/d.m4a",

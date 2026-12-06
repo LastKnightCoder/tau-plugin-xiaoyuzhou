@@ -6,3 +6,4 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - "@xiongtao.xt/tau-ui@0.7.1"
   - "@xiongtao.xt/tau-plugins@0.68.0"
+  - "@xiongtao.xt/tau-plugins@0.75.0"

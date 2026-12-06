@@ -1,4 +1,4 @@
-import type { AudioInstance, AudioRef, ResolvedAudio } from "@tau/plugins";
+import type { AudioInstance, AudioRef, SelectedAudioItem } from "@tau/plugins";
 
 type Fetch = typeof globalThis.fetch;
 
@@ -108,20 +108,27 @@ function readRef(ref: AudioRef) {
   return eid;
 }
 
+export async function resolveXiaoyuzhouEpisode(
+  fetch: Fetch,
+  url: string,
+  signal: AbortSignal
+): Promise<SelectedAudioItem> {
+  const eid = episodeIdFromUrl(url);
+  if (!eid) throw new Error("请粘贴小宇宙单集链接");
+  const episode = await fetchEpisode(fetch, eid, signal);
+  return {
+    title: episode.title,
+    ...(episode.cover ? { cover: episode.cover } : {}),
+    ...(episode.podcast ? { author: episode.podcast } : {}),
+    url: episodePageUrl(eid),
+    ref: { eid },
+  };
+}
+
 export function createXiaoyuzhouInstance(fetch: Fetch): AudioInstance {
   return {
     matches: url => episodeIdFromUrl(url) !== null,
-    async resolve(url, signal): Promise<ResolvedAudio> {
-      const eid = episodeIdFromUrl(url);
-      if (!eid) throw new Error("请粘贴小宇宙单集链接");
-      const episode = await fetchEpisode(fetch, eid, signal);
-      return {
-        title: episode.title,
-        ...(episode.cover ? { cover: episode.cover } : {}),
-        ...(episode.podcast ? { author: episode.podcast } : {}),
-        ref: { eid },
-      };
-    },
+    resolveUrl: (url, signal) => resolveXiaoyuzhouEpisode(fetch, url, signal),
     // 音频地址随节目更新可能变化，每次播放前重新读取
     async getPlayback(ref, signal) {
       return { url: (await fetchEpisode(fetch, readRef(ref), signal)).audioUrl };

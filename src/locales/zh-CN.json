@@ -1,0 +1,14 @@
+{
+  "provider.name": "小宇宙",
+  "picker.urlLabel": "单集链接",
+  "picker.urlHint": "粘贴小宇宙单集页面链接",
+  "picker.urlPlaceholder": "https://www.xiaoyuzhoufm.com/episode/...",
+  "picker.empty": "请输入小宇宙单集链接",
+  "picker.invalid": "请输入有效的小宇宙单集链接",
+  "picker.analyze": "解析链接",
+  "picker.analyzing": "正在解析…",
+  "picker.back": "返回",
+  "picker.cancel": "取消",
+  "picker.confirm": "确认添加",
+  "picker.submitting": "正在添加…"
+}

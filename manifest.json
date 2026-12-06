@@ -17,10 +17,10 @@
       "keywords": ["Xiaoyuzhou", "podcast", "audio"]
     }
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "targets": {
     "desktop": {
-      "minAppVersion": "0.71.0"
+      "minAppVersion": "0.74.0"
     }
   }
 }

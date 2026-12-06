@@ -18,6 +18,6 @@ Add Xiaoyuzhou podcast episodes to your notes and whiteboards, and take notes wh
 
 **Can I add paid episodes?** Not yet. Only free episodes are supported.
 
-**Can I listen offline?** Audio streams by default. Turn on automatic caching for remote audio in Settings, and episodes you have played are saved on this device for offline listening.
+**Can I listen offline?** Audio streams by default. Audio Notes cache the audio when generating waveforms or transcriptions. Episodes already cached on this device can be played offline.
 
 **What if an episode is taken down?** Episodes you already added show "This episode doesn't exist or has been removed" and can no longer play.
